@@ -8,8 +8,6 @@ filename_convention_scheme:standard
 # Expanded name to use for application
 full_name:Log Dump
 
-home_operating_system:nt
-
 copy_test_path:logs
 
 [collate_file]

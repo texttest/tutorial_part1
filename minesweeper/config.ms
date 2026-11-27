@@ -6,5 +6,3 @@ filename_convention_scheme:standard
 
 # Expanded name to use for application
 full_name:Minesweeper
-
-home_operating_system:nt
