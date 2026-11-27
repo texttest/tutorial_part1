@@ -16,4 +16,6 @@ edited_fish:fish.txt
 [run_dependent_text]
 stdout:(running at ).*${REPLACE running at <date>}
 stdout:{INTERNAL writedir}{REPLACE <sandbox>}
+# Windows path separators, so results approved on Windows also pass on macOS and Linux
+stdout:\\{REPLACE /}
 [end]
