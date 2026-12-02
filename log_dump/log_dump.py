@@ -11,7 +11,7 @@ def main():
     if "LOG_LOCATION" in os.environ.keys():
         log_location = os.environ["LOG_LOCATION"]
     else:
-        log_location = os.path.join("~", "logs")
+        log_location = os.path.join(os.path.expanduser("~"), "logs")
 
     logfile1_path = os.path.join(log_location, "app1", "errors.log")
     logfile2_path = os.path.join(log_location, "app2", "errors.log")
